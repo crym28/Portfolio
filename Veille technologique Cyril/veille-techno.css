@@ -1,90 +1,245 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Veille Technologique - Portfolio de Cyril RAMBAUD</title>
-    <link rel="stylesheet" href="Veille technologique Cyril/veille-techno.css">
-    <link rel="icon" href="images/Logo-Cyril.png" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-    <script src="Veille technologique Cyril/veille-techno.js" defer></script>
-    <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="3b9c4e63-d9d2-41fe-b9f8-6572f9a92cff";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
-</head>
-<body>
-    <header>
-        <nav class="navbar">
-            <div class="logo-container">
-                <a href="index.html">
-                    <img src="images/Logo-Cyril.png" alt="Logo Cyril RAMBAUD" class="logo">
-                </a>
-            </div>
-            <div class="menu-toggle" id="mobile-menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="formations.html">Formations</a></li>
-                <li><a href="competences.html">Compétences</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="stages.html">Stages</a></li>
-                <li><a href="Veille technologique Cyril/Veille techno.html">Veille Technologique</a></li>
-                <li><a href="certifications.html">Certifications</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+/* CSS Variables for consistency */
+:root {
+    --primary-color: #3b82f6;
+    --secondary-color: #a855f7;
+    --text-color: #333;
+    --bg-color: #f9f9f9;
+    --card-bg: white;
+    --border-color: #e2e8f0;
+    --shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
 
-    <section class="content veille-section">
-        <h1>Veille Technologique sur la Robotique</h1>
-        <p>Restez à jour avec les dernières avancées dans le domaine de la robotique</p>
-        <div class="button-group">
-            <a class="btn" href="Veille technologique Cyril/article.html">Les Actualités sur la robotique</a>
-            <a class="btn" href="Veille technologique Cyril/Conclusion.html">Résumés des articles et Conclusion</a>
-        </div>
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        <div class="veille-item">
-            <h2>Bienvenue sur notre site de veille technologique en robotique</h2>
-            <p>Obtenez les dernières nouvelles, articles et ressources en robotique</p>
-            <h3>Présentation du thème</h3>
-            <p><strong>Qu'est-ce que la Robotique ?</strong></p>
-            <p>La robotique est la création et l'utilisation de robots.</p>
-            <p>Les robots sont des machines conçues pour effectuer des tâches automatiquement, commandés par l'homme.</p>
-            <p>Ils interviennent dans divers domaines comme la médecine, la cuisine, l'armée et bien d'autres...</p>
-            <p>En résumé, la robotique concerne les machines intelligentes qui remplacent l'humain dans certaines tâches.</p>
-            <div class="image-frame">
-                <img src="Veille technologique Cyril/Images/robot-anthropomorphe-interieur.jpg" alt="Robot Anthropomorphe" loading="lazy">
-            </div>
-        </div>
+html {
+    scroll-behavior: smooth;
+}
 
-        <div class="veille-item">
-            <h2>Contactez-moi</h2>
-            <p>Si vous avez des questions ou des commentaires, contactez-moi à l'adresse suivante : <a href="mailto:rambaudcyril28@gmail.com">rambaudcyril28@gmail.com</a></p>
-        </div>
-    </section>
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    padding: 20px;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
 
-    <button class="scroll-top btn" aria-label="Retour en haut">↑</button>
+/* Background Image with Parallax */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('Images/robot-anthropomorphe-interieur.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    opacity: 0.1;
+    z-index: -1;
+}
 
-    <footer>
-        <p>&copy; Cyril RAMBAUD 2025 - Tous droits réservés</p>
-        <div class="social-links">
-            <a href="https://www.linkedin.com/in/cyrilrambaud">LinkedIn</a>
-            <a>|</a>
-            <a href="contact.html">Contact</a>
-            <a>|</a>
-            <a href="Mentions légales.html">Mentions légales</a>
-        </div>
-    </footer>
+/* Headings */
+h1, h2, h3 {
+    color: var(--text-color);
+    margin-bottom: 15px;
+}
 
-    <script>
-        const mobileMenu = document.getElementById('mobile-menu');
-        const navMenu = document.querySelector('.nav-menu');
+h1 {
+    font-size: 2.5rem;
+    text-align: center;
+}
 
-        mobileMenu.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
-            mobileMenu.classList.toggle('active');
-        });
-    </script>
-</body>
-</html>
+h2 {
+    font-size: 1.6rem;
+    color: var(--primary-color);
+}
+
+h3 {
+    font-size: 1.3rem;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1rem;
+    color: var(--text-color);
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Links */
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--secondary-color);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin: 10px;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Button Group */
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+/* Image Container */
+.image-frame {
+    padding: 10px;
+    background: var(--card-bg);
+    border-radius: 8px;
+    margin: 15px 0;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.image-frame:hover {
+    transform: scale(1.05);
+}
+
+.image-frame img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 2px solid var(--border-color);
+}
+
+/* Veille Section */
+.veille-section {
+    max-width: 1200px;
+    margin: 100px auto 50px;
+    padding: 20px;
+}
+
+.veille-section h1 {
+    margin-bottom: 20px;
+}
+
+.veille-section > p {
+    font-size: 1.1rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.veille-item {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+    animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.veille-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Articles Grid */
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.article-item {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeInUp 0.6s ease-out forwards;
+    text-align: center;
+}
+
+.article-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Scroll to Top Button */
+.scroll-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.scroll-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .veille-section {
+        margin: 80px auto 30px;
+        padding: 15px;
+    }
+
+    .veille-section h1 {
+        font-size: 2rem;
+    }
+
+    .veille-item h2, .article-item h2 {
+        font-size: 1.4rem;
+    }
+
+    .veille-item h3 {
+        font-size: 1.2rem;
+    }
+
+    .veille-item p, .article-item p {
+        font-size: 0.9rem;
+    }
+
+    .image-frame img {
+        max-height: 150px;
+    }
+
+    .btn {
+        padding: 8px 16px;
+        font-size: 0.9rem;
+    }
+}
