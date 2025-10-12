@@ -5,12 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projets - Portfolio de Cyril RAMBAUD</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="images/Logo-Cyril.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="3b9c4e63-d9d2-41fe-b9f8-6572f9a92cff";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
 </head>
 <body>
     <header>
-        <nav>
-            <ul>
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="images/Logo-Cyril.png" alt="Logo Cyril RAMBAUD" class="logo">
+                </a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="formations.html">Formations</a></li>
                 <li><a href="competences.html">Compétences</a></li>
@@ -23,76 +35,67 @@
         </nav>
     </header>
 
-    <section class="content">
+    <section class="content projects-section">
         <h1>Mes Projets</h1>
-
-        <!-- Grille de projets -->
         <div class="projects-grid">
             <div class="project">
-                <img src="images/site vitrine img.png" width="80%">
+                <img src="images/site vitrine img.png" alt="Site Vitrine">
                 <h2>Site Vitrine</h2>
-                <p>Projet en début de première année de BTS</p>
-                <p>Premièrement le site a été fait en groupe pour le design du site et des idées de produits puis en deuxième temps en solo pour le transformé en site dynamique avec un fonction Connexion/Inscription</p>
+                <p>Projet réalisé en début de première année de BTS. Conçu en groupe pour le design et les idées de produits, puis en solo pour le transformer en site dynamique avec une fonctionnalité Connexion/Inscription.</p>
                 <a href="Site Vitrine Cyril/Accueil/Accueil.html" class="btn">Voir le site</a>
             </div>
-            </div>
             <div class="project">
-                <img src="images/Robot.jpg" width="80%">
+                <img src="images/Robot.jpg" alt="Veille Technologique">
                 <h2>Veille Technologique</h2>
-                <p>Projet en début de première année de BTS sur la robotique</p>
-                <p>Une veille technologique consiste à surveiller de manière continue les évolutions, les tendances et les innovations dans le domaine technologique afin de rester informé et de pouvoir anticiper les changements qui pourraient avoir un impact sur une organisation dans mon exemple ça sera sur la robotique</p>
+                <p>Projet de première année de BTS sur la robotique. Une veille technologique pour surveiller les évolutions et tendances dans ce domaine.</p>
                 <a href="Veille technologique Cyril/Veille techno.html" class="btn">Voir ma Veille technologique</a>
             </div>
             <div class="project">
-                <img src="images/LogesImmo.jpg"  width="10%">
+                <img src="images/LogesImmo.jpg" alt="LogesImmo Evry">
                 <h2>LogesImmo Evry</h2>
-                <p>Projet en début de deuxième année de BTS</p>
-                <p> L'objectif principal était de construire une architecture réseau efficace tout en
-                assurant la cohésion entre un serveur Linux et des clients Windows. Grâce à un cahier des charges bien
-                défini, nous avons pu aborder cette tâche de manière structurée, en élaborant un plan d’adressage IP
-                approprié et en installant les services essentiels tels que DNS et DHCP.</p>
+                <p>Projet de début de deuxième année de BTS. Construction d’une architecture réseau avec un serveur Linux et des clients Windows, incluant DNS et DHCP.</p>
                 <a href="Documents/Logesimmo_Cyril.pdf" class="btn">Voir mon projet</a>
             </div>
-        
             <div class="project">
-                <img src="images/image projet FTP.jpg">
+                <img src="images/image projet FTP.jpg" alt="FTP Raspberry">
                 <h2>FTP Raspberry</h2>
-                <p>Projet de fin de deuxième année de BTS</p>
-                <p>Le protocole FTP (File Transfer Protocol) est un protocole de communication destiné
-                au partage de fichiers sur un réseau TCP/IP. Il permet de transmettre un fichier de
-                manière efficace et fiable entre un client et un serveur ou encore entre deux serveurs.
-                Il utilise deux ports, le port 20 pour les commandes et le port 21 pour les transferts. Il
-                existe plusieurs clients FTP, notamment FileZilla sur Windows.</p>
+                <p>Projet de fin de deuxième année de BTS. Mise en place d’un serveur FTP sur Raspberry pour le partage de fichiers via le protocole TCP/IP.</p>
                 <a href="Documents/Fiche_utilisateur_FTP.pdf" class="btn">Voir la fiche utilisateur</a>
             </div>
-        
             <div class="project">
-                <img src="images/CW91.jpg">
+                <img src="images/CW91.jpg" alt="Co-Working 91">
                 <h2>Co-Working 91</h2>
-                <p>Projet de fin de deuxième année de BTS</p>
-                <p>CW91 consiste à un travail de solo dans un premier temps puis en groupe en se répartissant les tâches puis ensuite chaque semaine un membre du groupe était désigné chef de projet.</p>
+                <p>Projet de fin de deuxième année de BTS. Travail initial en solo, puis en groupe avec répartition des tâches et rotation des chefs de projet.</p>
                 <a href="Documents/Projet_CW91_Cyril.pdf" class="btn">Voir le compte rendu du projet</a>
             </div>
-        
             <div class="project">
-                <img src="images/image projet GSB.jpg">
+                <img src="images/image projet GSB.jpg" alt="GSB">
                 <h2>GSB</h2>
-                <p>Projet de fin de deuxième année de BTS</p>
-                <p>Nous avons configuré un serveur Windows pour gérer les services de domaine et la gestion de groupe, 
-                puis OCS GLPI pour la gestion du parc informatique. Veeam Backup a été utilisé pour la sauvegarde et la restauration des systèmes et fichiers, 
-                et pour mettre en place un Plan de Reprise d'Activité (PRA). Nous avons également configuré un NAS pour le stockage</p>
+                <p>Projet de fin de deuxième année de BTS. Configuration d’un serveur Windows, gestion de domaine, utilisation d’OCS GLPI, Veeam Backup et NAS pour le stockage.</p>
                 <a href="Documents/Architecture_GSB.pdf" class="btn">Voir l'architecture réseau de GSB</a>
             </div>
-            
-            
         </div>
     </section>
 
     <footer>
-        <p>&copy; Cyril RAMBAUD 2024 - Tous droits réservés</p>
+        <p>&copy; Cyril RAMBAUD 2025 - Tous droits réservés</p>
         <div class="social-links">
-             <a href="https://www.linkedin.com/in/cyrilrambaud">Linkedin</a><a>|</a><a href="contact.html">Contact</a><a>|</a><a href="Mentions légales.html">Mentions légales</a>
+            <a href="https://www.linkedin.com/in/cyrilrambaud">LinkedIn</a>
+            <a>|</a>
+            <a href="contact.html">Contact</a>
+            <a>|</a>
+            <a href="Mentions légales.html">Mentions légales</a>
         </div>
     </footer>
+
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileMenu.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+        });
+    </script>
 </body>
 </html>
