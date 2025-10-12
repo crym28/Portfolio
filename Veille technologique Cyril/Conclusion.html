@@ -3,38 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conclusion</title>
-    <link rel="stylesheet" href="veille-techno.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
-    <script src="veille-techno.js" defer></script>
+    <title>Conclusion - Portfolio de Cyril RAMBAUD</title>
+    <link rel="stylesheet" href="Veille technologique Cyril/veille-techno.css">
+    <link rel="icon" href="images/Logo-Cyril.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="Veille technologique Cyril/veille-techno.js" defer></script>
+    <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="3b9c4e63-d9d2-41fe-b9f8-6572f9a92cff";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
 </head>
 <body>
-    <a class="button" href="Veille techno.html">Retour</a>
-    
-    <div class="titre animate">
-        <h1>Conclusion</h1>
-    </div>
-    
-    <p class="animate">
-        La robotique progresse rapidement, avec des robots humanoïdes participant à des événements comme le semi-marathon de Pékin, montrant leur potentiel d'intégration dans des contextes compétitifs.
-    </p>
-    <p class="animate">
-        Des innovations comme celles de Huawei, avec des bras robotiques pour la recharge de véhicules, illustrent son impact dans des secteurs clés comme la mobilité.
-    </p>
-    <p class="animate">
-        Cependant, des incidents tragiques, comme la mort d'un employé sud-coréen tué par un robot, rappellent la nécessité de réglementations strictes pour garantir la sécurité.
-    </p>
-    <p class="animate">
-        Les robots et drones utilisés pour les secours montrent aussi leur utilité en situations d'urgence.
-    </p>
-    <p class="animate">
-        La robotique offre des avancées prometteuses, mais elle soulève aussi des enjeux éthiques et de sécurité à ne pas négliger.
-    </p>
-    
-    <div class="container animate">
-        <img src="Images/arriere-plan-technologique-tactile-remake-moderne-creation-adam.jpg" alt="Illustration Technologique" loading="lazy">
-    </div>
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="images/Logo-Cyril.png" alt="Logo Cyril RAMBAUD" class="logo">
+                </a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="Veille technologique Cyril/Veille techno.html">Veille Technologique</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <button class="scroll-top button" aria-label="Retour en haut">↑</button>
+    <section class="content veille-section">
+        <h1>Conclusion</h1>
+        <div class="veille-item">
+            <p>La robotique progresse rapidement, avec des robots humanoïdes participant à des événements comme le semi-marathon de Pékin, montrant leur potentiel d'intégration dans des contextes compétitifs.</p>
+            <p>Des innovations comme celles de Huawei, avec des bras robotiques pour la recharge de véhicules, illustrent son impact dans des secteurs clés comme la mobilité.</p>
+            <p>Cependant, des incidents tragiques, comme la mort d'un employé sud-coréen tué par un robot, rappellent la nécessité de réglementations strictes pour garantir la sécurité.</p>
+            <p>Les robots et drones utilisés pour les secours montrent aussi leur utilité en situations d'urgence.</p>
+            <p>La robotique offre des avancées prometteuses, mais elle soulève aussi des enjeux éthiques et de sécurité à ne pas négliger.</p>
+            <div class="image-frame">
+                <img src="Veille technologique Cyril/Images/arriere-plan-technologique-tactile-remake-moderne-creation-adam.jpg" alt="Illustration Technologique" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <button class="scroll-top btn" aria-label="Retour en haut">↑</button>
+
+    <footer>
+        <p>&copy; Cyril RAMBAUD 2025 - Tous droits réservés</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/cyrilrambaud">LinkedIn</a>
+            <a>|</a>
+            <a href="contact.html">Contact</a>
+            <a>|</a>
+            <a href="Mentions légales.html">Mentions légales</a>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileMenu.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+        });
+    </script>
 </body>
 </html>
