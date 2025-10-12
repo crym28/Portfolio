@@ -1,14 +1,28 @@
-<html>
+<!DOCTYPE html>
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Certifications - Portfolio de Cyril RAMBAUD</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="images/Logo-Cyril.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="3b9c4e63-d9d2-41fe-b9f8-6572f9a92cff";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
 </head>
 <body>
     <header>
-        <nav>
-            <ul>
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="images/Logo-Cyril.png" alt="Logo Cyril RAMBAUD" class="logo">
+                </a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="formations.html">Formations</a></li>
                 <li><a href="competences.html">Compétences</a></li>
@@ -21,49 +35,72 @@
         </nav>
     </header>
 
-    <section class="content">
+    <section class="content certifications-section">
         <h1>Mes Certifications</h1>
         <p>Voici les certifications que j'ai obtenues :</p>
-        
-        <div class="certifications">
+        <div class="certifications-grid">
             <div class="certification">
-                <img src="images/SECNUM.jpeg" alt="Certification 1">
+                <div class="image-frame">
+                    <img src="images/SECNUM.jpeg" alt="SecNum Académie ANSSI">
+                </div>
                 <h2>SecNum Académie ANSSI</h2>
-                <p></p>
+                <p>Formation en cybersécurité dispensée par l’ANSSI, axée sur les bonnes pratiques de sécurité informatique.</p>
                 <a href="Certifs/Secnum.pdf" class="btn">Voir la Certification</a>
             </div>
             <div class="certification">
-                <img src="images/CNIL_logo.png" alt="Certification 2">
-                <h2>L'atelier RGPD</h2>
-                <p></p>
+                <div class="image-frame">
+                    <img src="images/CNIL_logo.png" alt="L'Atelier RGPD">
+                </div>
+                <h2>L'Atelier RGPD</h2>
+                <p>Formation sur le Règlement Général sur la Protection des Données, couvrant la conformité et la gestion des données personnelles.</p>
                 <a href="Certifs/Atelier RGPD.pdf" class="btn">Voir la Certification</a>
             </div>
-             <div class="certification">
-                <img src="images/CISCO.jpeg" alt="Certification 3">
-                <h2>Cisco Netacad</h2>
-                <p>Introduction to Cybersecurity</p>
+            <div class="certification">
+                <div class="image-frame">
+                    <img src="images/CISCO.jpeg" alt="Cisco Netacad - Introduction to Cybersecurity">
+                </div>
+                <h2>Cisco Netacad - Introduction to Cybersecurity</h2>
+                <p>Introduction aux concepts fondamentaux de la cybersécurité, incluant les menaces et les mesures de protection.</p>
                 <a href="Certifs/Introduction to Cybersecurity.pdf" class="btn">Voir la Certification</a>
             </div>
             <div class="certification">
-                <img src="images/CISCO.jpeg" alt="Certification 3">
-                <h2>Cisco Netacad</h2>
-                <p>Cybersecurity Essentials</p>
+                <div class="image-frame">
+                    <img src="images/CISCO.jpeg" alt="Cisco Netacad - Cybersecurity Essentials">
+                </div>
+                <h2>Cisco Netacad - Cybersecurity Essentials</h2>
+                <p>Approfondissement des compétences en cybersécurité, avec un focus sur les techniques de sécurisation des réseaux.</p>
                 <a href="Certifs/Cybersecurity Essentials.pdf" class="btn">Voir la Certification</a>
             </div>
             <div class="certification">
-                <img src="images/pix.png" alt="Certification 4">
+                <div class="image-frame">
+                    <img src="images/pix.png" alt="PIX">
+                </div>
                 <h2>PIX</h2>
-                <p></p>
+                <p>Certification des compétences numériques, évaluant les aptitudes dans divers domaines de l’informatique et du numérique.</p>
                 <a href="Certifs/attestation-pix-20241209.pdf" class="btn">Voir la Certification</a>
             </div>
         </div>
     </section>
 
     <footer>
-        <p>&copy; Cyril RAMBAUD 2024 - Tous droits réservés</p>
+        <p>&copy; Cyril RAMBAUD 2025 - Tous droits réservés</p>
         <div class="social-links">
-             <a href="https://www.linkedin.com/in/cyrilrambaud">Linkedin</a><a>|</a><a href="contact.html">Contact</a><a>|</a><a href="Mentions légales.html">Mentions légales</a>
+            <a href="https://www.linkedin.com/in/cyrilrambaud">LinkedIn</a>
+            <a>|</a>
+            <a href="contact.html">Contact</a>
+            <a>|</a>
+            <a href="Mentions légales.html">Mentions légales</a>
         </div>
     </footer>
+
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileMenu.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+        });
+    </script>
 </body>
 </html>
