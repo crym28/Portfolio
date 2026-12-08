@@ -6,7 +6,8 @@
     <title>Mentions Légales - Portfolio de Cyril RAMBAUD</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="images/Logo-Cyril.png" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="3b9c4e63-d9d2-41fe-b9f8-6572f9a92cff";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
 </head>
 <body>
@@ -15,6 +16,7 @@
             <div class="logo-container">
                 <a href="index.html">
                     <img src="images/Logo-Cyril.png" alt="Logo Cyril RAMBAUD" class="logo">
+                    <span class="brand-tag">cyril<span>@</span>rambaud:~$</span>
                 </a>
             </div>
             <div class="menu-toggle" id="mobile-menu">
@@ -37,6 +39,8 @@
 
     <section class="content legal-section">
         <h1>Mentions Légales</h1>
+        <p class="section-subtitle">Informations légales relatives à l'édition et à l'hébergement de ce portfolio.</p>
+
         <div class="legal-grid">
             <div class="legal-item">
                 <h2>1. Éditeur du site</h2>
@@ -47,10 +51,10 @@
             </div>
             <div class="legal-item">
                 <h2>2. Hébergeur du site</h2>
-                <p>Le site est hébergé par :</p>
-                <p><strong>PlanetHoster</strong></p>
-                <p>Adresse : 4416, rue Louis-B.-Mayer, Laval (Québec), Canada</p>
-                <p>Téléphone : +1 514-905-8002</p>
+                <p>Le site est hébergé via <strong>GitHub Pages</strong> par :</p>
+                <p><strong>GitHub, Inc.</strong></p>
+                <p>Adresse : 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis</p>
+                <p>Site web : <a href="https://pages.github.com" target="_blank">https://pages.github.com</a></p>
             </div>
             <div class="legal-item">
                 <h2>3. Propriété intellectuelle</h2>
@@ -77,12 +81,12 @@
     </section>
 
     <footer>
-        <p>&copy; Cyril RAMBAUD 2025 - Tous droits réservés</p>
+        <p>&copy; Cyril RAMBAUD 2026 - Tous droits réservés</p>
         <div class="social-links">
-            <a href="https://www.linkedin.com/in/cyrilrambaud">LinkedIn</a>
-            <a>|</a>
+            <a href="https://www.linkedin.com/in/cyrilrambaud" target="_blank">LinkedIn</a>
+            <span>|</span>
             <a href="contact.html">Contact</a>
-            <a>|</a>
+            <span>|</span>
             <a href="Mentions légales.html">Mentions légales</a>
         </div>
     </footer>
@@ -90,7 +94,6 @@
     <script>
         const mobileMenu = document.getElementById('mobile-menu');
         const navMenu = document.querySelector('.nav-menu');
-
         mobileMenu.addEventListener('click', () => {
             navMenu.classList.toggle('active');
             mobileMenu.classList.toggle('active');
