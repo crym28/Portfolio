@@ -6,7 +6,8 @@
     <title>Formations - Portfolio de Cyril RAMBAUD</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="images/Logo-Cyril.png" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="3b9c4e63-d9d2-41fe-b9f8-6572f9a92cff";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
 </head>
 <body>
@@ -15,6 +16,7 @@
             <div class="logo-container">
                 <a href="index.html">
                     <img src="images/Logo-Cyril.png" alt="Logo Cyril RAMBAUD" class="logo">
+                    <span class="brand-tag">cyril<span>@</span>rambaud:~$</span>
                 </a>
             </div>
             <div class="menu-toggle" id="mobile-menu">
@@ -24,7 +26,7 @@
             </div>
             <ul class="nav-menu">
                 <li><a href="index.html">Accueil</a></li>
-                <li><a href="formations.html">Formations</a></li>
+                <li><a href="formations.html" class="active">Formations</a></li>
                 <li><a href="competences.html">Compétences</a></li>
                 <li><a href="projets.html">Projets</a></li>
                 <li><a href="stages.html">Stages</a></li>
@@ -37,15 +39,19 @@
 
     <section class="content formations-section">
         <h1>Mes Formations</h1>
-        <div class="formation">
-            <h2>BTS SIO - Option SISR</h2>
-            <p><strong>2021 - 2023</strong></p>
-            <p>Formation en <strong>Services Informatiques aux Organisations</strong>, spécialité <strong>Solutions d’Infrastructure, Systèmes et Réseaux (SISR)</strong>. Cette formation m’a permis d’acquérir des compétences en gestion des infrastructures informatiques, administration des serveurs, sécurisation des réseaux, et virtualisation.</p>
-        </div>
-        <div class="formation">
-            <h2>Bachelor Systèmes et Réseaux - ESGI</h2>
-            <p><strong>2023 - Présent</strong></p>
-            <p>Spécialité <strong>Systèmes, Réseaux et Cloud Computing (SRC)</strong>. Formation axée sur la gestion avancée des infrastructures réseau, la virtualisation, et les technologies cloud.</p>
+        <p class="section-subtitle">Parcours académique et expériences professionnelles dans l'administration des systèmes, des réseaux et du cloud.</p>
+
+        <div class="formations-grid">
+            <div class="formation">
+                <h2>Bachelor Systèmes et Réseaux - ESGI</h2>
+                <p><strong>2023 - Présent</strong></p>
+                <p>Spécialité <strong>Systèmes, Réseaux et Cloud Computing (SRC)</strong>. Formation axée sur la gestion avancée des infrastructures réseau, la virtualisation, et les technologies cloud.</p>
+            </div>
+            <div class="formation">
+                <h2>BTS SIO - Option SISR</h2>
+                <p><strong>2021 - 2023</strong></p>
+                <p>Formation en <strong>Services Informatiques aux Organisations</strong>, spécialité <strong>Solutions d’Infrastructure, Systèmes et Réseaux (SISR)</strong>. Cette formation m’a permis d’acquérir des compétences en gestion des infrastructures informatiques, administration des serveurs, sécurisation des réseaux, et virtualisation.</p>
+            </div>
         </div>
 
         <h2>Projets réalisés</h2>
@@ -105,18 +111,18 @@
             </div>
         </div>
 
-        <div class="certification">
-            <a href="Documents/Cyril CV.pdf" class="btn">Voir mon CV</a>
+        <div class="cv-cta-wrapper">
+            <a href="Documents/Cyril CV.pdf" class="btn" target="_blank">Voir mon CV (PDF)</a>
         </div>
     </section>
 
     <footer>
-        <p>&copy; Cyril RAMBAUD 2025 - Tous droits réservés</p>
+        <p>&copy; Cyril RAMBAUD 2026 - Tous droits réservés</p>
         <div class="social-links">
-            <a href="https://www.linkedin.com/in/cyrilrambaud">LinkedIn</a>
-            <a>|</a>
+            <a href="https://www.linkedin.com/in/cyrilrambaud" target="_blank">LinkedIn</a>
+            <span>|</span>
             <a href="contact.html">Contact</a>
-            <a>|</a>
+            <span>|</span>
             <a href="Mentions légales.html">Mentions légales</a>
         </div>
     </footer>
@@ -124,7 +130,6 @@
     <script>
         const mobileMenu = document.getElementById('mobile-menu');
         const navMenu = document.querySelector('.nav-menu');
-
         mobileMenu.addEventListener('click', () => {
             navMenu.classList.toggle('active');
             mobileMenu.classList.toggle('active');
@@ -132,4 +137,3 @@
     </script>
 </body>
 </html>
-
