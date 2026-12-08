@@ -6,7 +6,8 @@
     <title>Compétences - Portfolio de Cyril RAMBAUD</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="images/Logo-Cyril.png" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="3b9c4e63-d9d2-41fe-b9f8-6572f9a92cff";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
 </head>
 <body>
@@ -15,6 +16,7 @@
             <div class="logo-container">
                 <a href="index.html">
                     <img src="images/Logo-Cyril.png" alt="Logo Cyril RAMBAUD" class="logo">
+                    <span class="brand-tag">cyril<span>@</span>rambaud:~$</span>
                 </a>
             </div>
             <div class="menu-toggle" id="mobile-menu">
@@ -25,7 +27,7 @@
             <ul class="nav-menu">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="formations.html">Formations</a></li>
-                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="competences.html" class="active">Compétences</a></li>
                 <li><a href="projets.html">Projets</a></li>
                 <li><a href="stages.html">Stages</a></li>
                 <li><a href="Veille technologique Cyril/Veille techno.html">Veille Technologique</a></li>
@@ -37,125 +39,91 @@
 
     <section class="content skills-section">
         <h1>Mes Compétences</h1>
+        <p class="section-subtitle">Technologies, outils d'administration, de virtualisation, de supervision et langages maîtrisés.</p>
+
         <div class="skills-grid">
             <div class="skill">
-                <div class="image-frame">
-                    <img src="images/HTML.png" alt="HTML Icon">
-                </div>
-                <p>HTML</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/CSS.png" alt="CSS Icon">
-                </div>
-                <p>CSS</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/JAVASCRIPT.png" alt="JavaScript Icon">
-                </div>
-                <p>JavaScript</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/PYTHON.png" alt="Python Icon">
-                </div>
-                <p>Python</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/PHP.png" alt="PHP Icon">
-                </div>
-                <p>PHP</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/MySQL.png" alt="MySQL Icon">
-                </div>
-                <p>MySQL</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/OFFICE.png" alt="Office Icon">
-                </div>
-                <p>Office</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/packet-tracer-icon.avif" alt="Packet Tracer Cisco Icon">
-                </div>
-                <p>Packet Tracer Cisco</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/glpi.png" alt="GLPI Icon">
-                </div>
-                <p>GLPI</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/ocs inventory.png" alt="OCS Inventory Icon">
-                </div>
-                <p>OCS Inventory</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/Zabbix.jpg" alt="Zabbix Icon">
-                </div>
-                <p>Zabbix</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/lamp.jpg" alt="LAMP Icon">
-                </div>
-                <p>LAMP</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/FTP.jpg" alt="FTP Icon">
-                </div>
-                <p>FTP</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/SSH.jpg" alt="SSH Icon">
-                </div>
-                <p>SSH</p>
-            </div>
-            <div class="skill">
-                <div class="image-frame">
-                    <img src="images/Proxmox.jfif" alt="Proxmox Icon">
-                </div>
+                <div class="image-frame"><img src="images/Proxmox.jfif" alt="Proxmox Icon"></div>
                 <p>Proxmox</p>
             </div>
             <div class="skill">
-                <div class="image-frame">
-                    <img src="images/Ping Castle.jfif" alt="Ping Castle Icon">
-                </div>
+                <div class="image-frame"><img src="images/packet-tracer-icon.avif" alt="Packet Tracer Cisco Icon"></div>
+                <p>Packet Tracer Cisco</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/Ping Castle.jfif" alt="Ping Castle Icon"></div>
                 <p>Ping Castle</p>
             </div>
             <div class="skill">
-                <div class="image-frame">
-                    <img src="images/icinga.jfif" alt="Icinga Icon">
-                </div>
+                <div class="image-frame"><img src="images/Zabbix.jpg" alt="Zabbix Icon"></div>
+                <p>Zabbix</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/icinga.jfif" alt="Icinga Icon"></div>
                 <p>Icinga</p>
             </div>
             <div class="skill">
-                <div class="image-frame">
-                    <img src="images/nagios.jfif" alt="Nagios Icon">
-                </div>
+                <div class="image-frame"><img src="images/nagios.jfif" alt="Nagios Icon"></div>
                 <p>Nagios</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/glpi.png" alt="GLPI Icon"></div>
+                <p>GLPI</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/ocs inventory.png" alt="OCS Inventory Icon"></div>
+                <p>OCS Inventory</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/lamp.jpg" alt="LAMP Icon"></div>
+                <p>LAMP</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/SSH.jpg" alt="SSH Icon"></div>
+                <p>SSH</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/FTP.jpg" alt="FTP Icon"></div>
+                <p>FTP</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/PYTHON.png" alt="Python Icon"></div>
+                <p>Python</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/MySQL.png" alt="MySQL Icon"></div>
+                <p>MySQL</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/PHP.png" alt="PHP Icon"></div>
+                <p>PHP</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/HTML.png" alt="HTML Icon"></div>
+                <p>HTML</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/CSS.png" alt="CSS Icon"></div>
+                <p>CSS</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/JAVASCRIPT.png" alt="JavaScript Icon"></div>
+                <p>JavaScript</p>
+            </div>
+            <div class="skill">
+                <div class="image-frame"><img src="images/OFFICE.png" alt="Office Icon"></div>
+                <p>Office</p>
             </div>
         </div>
     </section>
 
     <footer>
-        <p>&copy; Cyril RAMBAUD 2025 - Tous droits réservés</p>
+        <p>&copy; Cyril RAMBAUD 2026 - Tous droits réservés</p>
         <div class="social-links">
-            <a href="https://www.linkedin.com/in/cyrilrambaud">LinkedIn</a>
-            <a>|</a>
+            <a href="https://www.linkedin.com/in/cyrilrambaud" target="_blank">LinkedIn</a>
+            <span>|</span>
             <a href="contact.html">Contact</a>
-            <a>|</a>
+            <span>|</span>
             <a href="Mentions légales.html">Mentions légales</a>
         </div>
     </footer>
@@ -163,7 +131,6 @@
     <script>
         const mobileMenu = document.getElementById('mobile-menu');
         const navMenu = document.querySelector('.nav-menu');
-
         mobileMenu.addEventListener('click', () => {
             navMenu.classList.toggle('active');
             mobileMenu.classList.toggle('active');
