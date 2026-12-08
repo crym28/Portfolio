@@ -4,18 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Conclusion - Portfolio de Cyril RAMBAUD</title>
+    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="Veille technologique Cyril/veille-techno.css">
     <link rel="icon" href="images/Logo-Cyril.png" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <script src="Veille technologique Cyril/veille-techno.js" defer></script>
     <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="3b9c4e63-d9d2-41fe-b9f8-6572f9a92cff";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
-†</head>
+</head>
 <body>
     <header>
         <nav class="navbar">
             <div class="logo-container">
                 <a href="index.html">
                     <img src="images/Logo-Cyril.png" alt="Logo Cyril RAMBAUD" class="logo">
+                    <span class="brand-tag">cyril<span>@</span>rambaud:~$</span>
                 </a>
             </div>
             <div class="menu-toggle" id="mobile-menu">
@@ -29,7 +32,7 @@
                 <li><a href="competences.html">Compétences</a></li>
                 <li><a href="projets.html">Projets</a></li>
                 <li><a href="stages.html">Stages</a></li>
-                <li><a href="Veille technologique Cyril/Veille techno.html">Veille Technologique</a></li>
+                <li><a href="Veille technologique Cyril/Veille techno.html" class="active">Veille Technologique</a></li>
                 <li><a href="certifications.html">Certifications</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
@@ -38,6 +41,13 @@
 
     <section class="content veille-section">
         <h1 class="animate">Conclusion</h1>
+        <p class="section-subtitle animate">Synthèse des enjeux techniques, éthiques et sécuritaires observés au fil de cette veille.</p>
+
+        <div class="button-group animate">
+            <a class="btn btn-secondary" href="Veille technologique Cyril/Veille techno.html">← Présentation</a>
+            <a class="btn" href="Veille technologique Cyril/article.html">← Les Actualités</a>
+        </div>
+
         <div class="veille-item animate">
             <p>La robotique progresse rapidement, avec des robots humanoïdes participant à des événements comme le semi-marathon de Pékin, montrant leur potentiel d'intégration dans des contextes compétitifs.</p>
             <p>Des innovations comme celles de Huawei, avec des bras robotiques pour la recharge de véhicules, illustrent son impact dans des secteurs clés comme la mobilité.</p>
@@ -53,12 +63,12 @@
     <button class="scroll-top btn" aria-label="Retour en haut">↑</button>
 
     <footer>
-        <p>&copy; Cyril RAMBAUD 2025 - Tous droits réservés</p>
+        <p>&copy; Cyril RAMBAUD 2026 - Tous droits réservés</p>
         <div class="social-links">
-            <a href="https://www.linkedin.com/in/cyrilrambaud">LinkedIn</a>
-            <a>|</a>
+            <a href="https://www.linkedin.com/in/cyrilrambaud" target="_blank">LinkedIn</a>
+            <span>|</span>
             <a href="contact.html">Contact</a>
-            <a>|</a>
+            <span>|</span>
             <a href="Mentions légales.html">Mentions légales</a>
         </div>
     </footer>
@@ -66,7 +76,6 @@
     <script>
         const mobileMenu = document.getElementById('mobile-menu');
         const navMenu = document.querySelector('.nav-menu');
-
         mobileMenu.addEventListener('click', () => {
             navMenu.classList.toggle('active');
             mobileMenu.classList.toggle('active');
