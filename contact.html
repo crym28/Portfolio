@@ -6,7 +6,8 @@
     <title>Contact - Portfolio de Cyril RAMBAUD</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="images/Logo-Cyril.png" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="3b9c4e63-d9d2-41fe-b9f8-6572f9a92cff";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
 </head>
 <body>
@@ -15,6 +16,7 @@
             <div class="logo-container">
                 <a href="index.html">
                     <img src="images/Logo-Cyril.png" alt="Logo Cyril RAMBAUD" class="logo">
+                    <span class="brand-tag">cyril<span>@</span>rambaud:~$</span>
                 </a>
             </div>
             <div class="menu-toggle" id="mobile-menu">
@@ -30,42 +32,42 @@
                 <li><a href="stages.html">Stages</a></li>
                 <li><a href="Veille technologique Cyril/Veille techno.html">Veille Technologique</a></li>
                 <li><a href="certifications.html">Certifications</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <section class="content contact-section">
         <h1>Contactez-moi</h1>
+        <p class="section-subtitle">Une opportunité d'alternance, un projet ou une question ? Envoyez-moi un message directement ci-dessous.</p>
+
         <div class="contact-form">
-            <div class="form-container">
-                <h2>Envoyez-moi un message</h2>
-                <div id="contact-form">
-                    <div class="form-group">
-                        <label for="name">Nom :</label>
-                        <input type="text" id="name" name="name" placeholder="Votre nom" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email :</label>
-                        <input type="email" id="email" name="email" placeholder="Votre email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message :</label>
-                        <textarea id="message" name="message" placeholder="Votre message" required></textarea>
-                    </div>
-                    <button class="btn" id="submit-btn">Envoyer</button>
+            <h2>Envoyez-moi un message</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nom :</label>
+                    <input type="text" id="name" name="name" placeholder="Votre nom" required>
                 </div>
-            </div>
+                <div class="form-group">
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" placeholder="Votre email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="message" placeholder="Votre message" required></textarea>
+                </div>
+                <button type="submit" class="btn" id="submit-btn">Envoyer le message</button>
+            </form>
         </div>
     </section>
 
     <footer>
-        <p>&copy; Cyril RAMBAUD 2025 - Tous droits réservés</p>
+        <p>&copy; Cyril RAMBAUD 2026 - Tous droits réservés</p>
         <div class="social-links">
-            <a href="https://www.linkedin.com/in/cyrilrambaud">LinkedIn</a>
-            <a>|</a>
+            <a href="https://www.linkedin.com/in/cyrilrambaud" target="_blank">LinkedIn</a>
+            <span>|</span>
             <a href="contact.html">Contact</a>
-            <a>|</a>
+            <span>|</span>
             <a href="Mentions légales.html">Mentions légales</a>
         </div>
     </footer>
@@ -73,44 +75,52 @@
     <script>
         const mobileMenu = document.getElementById('mobile-menu');
         const navMenu = document.querySelector('.nav-menu');
-
         mobileMenu.addEventListener('click', () => {
             navMenu.classList.toggle('active');
             mobileMenu.classList.toggle('active');
         });
 
         // Gestion du formulaire avec Formspree
+        const contactForm = document.getElementById('contact-form');
         const submitBtn = document.getElementById('submit-btn');
-        submitBtn.addEventListener('click', async () => {
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const message = document.getElementById('message').value;
+
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
 
             if (!name || !email || !message) {
                 alert('Veuillez remplir tous les champs.');
                 return;
             }
 
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Envoi en cours...';
+
             try {
                 const response = await fetch('https://formspree.io/f/xeoovldw', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',
+                        'Accept': 'application/json'
                     },
                     body: JSON.stringify({ name, email, message }),
                 });
 
                 if (response.ok) {
                     alert('Message envoyé avec succès !');
-                    document.getElementById('contact-form').reset();
+                    contactForm.reset();
                 } else {
                     alert('Une erreur est survenue. Veuillez réessayer.');
                 }
             } catch (error) {
                 alert('Une erreur est survenue. Veuillez réessayer.');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Envoyer le message';
             }
         });
     </script>
 </body>
 </html>
-
